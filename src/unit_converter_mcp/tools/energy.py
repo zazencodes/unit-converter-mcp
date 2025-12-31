@@ -19,8 +19,8 @@ ENERGY_UNIT = Literal[
     "calorie",
     "kilocalorie",
     "therm",
-    "foot‑pound force",
-    "inch‑pound force",
+    "foot-pound force",
+    "inch-pound force",
     "erg",
     "electron volt",
 ]
@@ -55,8 +55,8 @@ def convert_energy_tool(
         "kilocalorie": 4_184.0,
         "therm": 105_505_585.257348,
         # Mechanical & particle‑physics units
-        "foot‑pound force": 1.355_817_948_331,
-        "inch‑pound force": 0.112_984_829_028,
+        "foot-pound force": 1.355_817_948_331,
+        "inch-pound force": 0.112_984_829_028,
         "erg": 1e-7,
         "electron volt": 1.602_176_634e-19,
     }
